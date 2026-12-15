@@ -15,7 +15,7 @@
 
 **CSE @ IIT Hyderabad · Class of 2027**
 
-`systems` · `backend infrastructure` · `compilers` · `applied ML`
+`distributed systems` · `backend infrastructure` · `compilers` · `applied AI`
 
 <br/>
 
@@ -31,11 +31,11 @@
 
 ## `01 / whoami`
 
-I like working close to the metal and tracing problems across the stack, from compiler passes and data structures to distributed services and GPU training systems.
+I like working close to the metal and tracing problems across the stack, from compiler passes and concurrency primitives to distributed GPU training and production backends.
 
 | | |
 |:--|:--|
-| **Currently building** | Tools for reasoning about failures in distributed training |
+| **Currently building** | Distributed training fault diagnostics, transactional backends, and geospatial ML pipelines |
 | **Engineering philosophy** | Small, testable components; explicit trade-offs; measurements over unbenchmarked claims of scale |
 
 ---
@@ -45,41 +45,48 @@ I like working close to the metal and tracing problems across the stack, from co
 ### TrainPulse
 *Research · Distributed training observability*
 
-Co-developed a lightweight fault-localization pipeline for multi-node LLM training. It combines iteration-time change detection, component-level anomaly scores, and dependency-aware reasoning to narrow down likely sources of fail-slow behavior.
+Co-developed a lightweight fault-localization pipeline for multi-node LLM training. Combines iteration-time change detection, component-level anomaly scores, and dependency-aware reasoning to pinpoint fail-slow behavior across training stages and hardware telemetry.
 
 - **100% single-fault localization accuracy**
 - **Under 1% runtime overhead**, compared with **2.18%** for the PyTorch profiler
-- Evaluated on a **4-node cluster** fine-tuning **Llama 3 8B**
+- Evaluated on a **4-node cluster** fine-tuning **Llama 3 8B** across **PyTorch DDP**, **DeepSpeed**, and **Horovod**
 
-**Stack:** `Python` · `PyTorch DDP` · `Distributed GPU training`
+**Stack:** `Python` · `PyTorch DDP` · `DeepSpeed` · `Distributed GPU systems`
 
 > Under submission to ACM SIGMETRICS 2027. The research code is not public yet; contact me for details.
+
+### [seatlock](https://github.com/Vishal45718/seatlock)
+*Transactional backend & concurrency*
+
+A concurrency-safe seat-locking REST service engineered around row-level locks (`SELECT ... FOR UPDATE`), partial unique indexes, lazy TTL expiration, Alembic schema migrations, and idempotent retry handling.
+
+**Stack:** `Python` · `FastAPI` · `SQLAlchemy 2.0` · `psycopg v3` · `PostgreSQL 16`
 
 ### [LAOP Compiler](https://github.com/Vishal45718/LAOP-compiler)
 *Compiler backend*
 
-A domain-specific compiler for linear-algebra expressions. The backend performs semantic checks and emits Eigen-based C++ code, with matrix-chain ordering as an optimization pass.
+A domain-specific compiler for linear-algebra expressions featuring AST parsing, compile-time type and matrix-dimension validation, matrix-chain multiplication optimization, and Eigen-backed C++ code generation.
 
-**Stack:** `C++` · `Eigen`
+**Stack:** `C++17` · `Eigen`
+
+### [ForestWatch_AI](https://github.com/Vishal45718/ForestWatch_AI)
+*Geospatial change detection & validation*
+
+An automated forest change-detection and benchmark validation pipeline combining EuroSAT-tuned classification, multi-temporal Sentinel-2 imagery from Microsoft Planetary Computer, and reference alignment against Global Forest Watch tree-cover-loss tiles.
+
+**Stack:** `Python` · `PyTorch` · `Rasterio` · `Sentinel-2` · `Global Forest Watch`
 
 ### [Self-Healing RAG](https://github.com/Vishal45718/Self_Healing_RAG)
-*Retrieval and evaluation*
+*Agentic retrieval & evaluation*
 
-A RAG pipeline that can critique its own response path: reformulate a query, retry grounded generation, or abstain when the evidence is weak. Includes an evaluation harness for comparison against baseline retrieval.
+A self-correcting retrieval pipeline with cyclic graph routing, query reformulation, grounded retry, abstention on weak evidence, and an automated evaluation harness verified with `pytest`.
 
 **Stack:** `Python` · `LangGraph` · `ChromaDB` · `Sentence Transformers`
-
-### [Scalable Recommendation System](https://github.com/Vishal45718/Scalable_Recommendation_System)
-*Backend and data infrastructure*
-
-An event-driven recommendation-system project exploring Kafka ingestion, vector retrieval with FAISS, and a Redis-backed feature cache.
-
-**Stack:** `FastAPI` · `Kafka` · `FAISS` · `Redis` · `PostgreSQL`
 
 ### [Inventory Management System](https://github.com/Vishal45718/IMS_Full-Stack-Inventory-Management-System)
 *Full-stack web application*
 
-A multi-branch inventory application with REST APIs, JWT authentication, role-based access, and relational data constraints around stock and orders.
+A multi-branch inventory platform built with REST APIs, JWT authentication, role-based access control, and relational database constraints, triggers, and stored functions for stock and order tracking.
 
 **Stack:** `Go` · `Gin` · `MySQL` · `Next.js`
 
@@ -102,7 +109,7 @@ A multi-branch inventory application with REST APIs, JWT authentication, role-ba
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-172033?style=flat-square&logo=postgresql&logoColor=67E8A5)
 ![Redis](https://img.shields.io/badge/Redis-172033?style=flat-square&logo=redis&logoColor=67E8A5)
 
-**Machine learning**<br/>
+**Machine learning and AI**<br/>
 ![PyTorch](https://img.shields.io/badge/PyTorch-172033?style=flat-square&logo=pytorch&logoColor=67E8A5)
 
 </div>
@@ -111,7 +118,7 @@ A multi-branch inventory application with REST APIs, JWT authentication, role-ba
 
 ## `04 / elsewhere`
 
-**Problem solving:** 500+ DSA problems solved on LeetCode
+**Problem solving:** 500+ DSA problems solved across competitive coding platforms
 
 <div align="center">
 
@@ -128,7 +135,7 @@ A multi-branch inventory application with REST APIs, JWT authentication, role-ba
   <img src="./assets/contact-cat.png" width="200" alt="A surprised ginger cat holding a telephone handset"/>
 </a>
 
-<sub><strong>Operator standing by.</strong> Happy to talk systems, infrastructure, compilers, and applied ML.</sub>
+<sub><strong>Operator standing by.</strong> Happy to talk systems, infrastructure, compilers, and applied AI.</sub>
 
 </div>
 
