@@ -15,7 +15,7 @@
 
 **CSE @ IIT Hyderabad · Class of 2027**
 
-`distributed systems` · `backend infrastructure` · `compilers` · `applied AI`
+`systems & distributed AI` · `applied AI & agents` · `full-stack & infra` · `compilers`
 
 <br/>
 
@@ -31,109 +31,130 @@
 
 ## `01 / whoami`
 
-I like working close to the metal and tracing problems across the stack, from compiler passes and database locking to distributed GPU training and agentic AI systems.
+I like working close to the metal and tracing problems across the stack—from compiler passes, concurrency locks, and multi-agent graphs to distributed GPU training and full-stack apps.
 
 | | |
 |:--|:--|
-| **Currently building** | Distributed training fault diagnostics, transactional backends, and geospatial ML pipelines |
+| **Currently building** | Fail-slow diagnostics for distributed training, geospatial change detection, and transactional backends |
 | **Engineering philosophy** | Small, testable components; explicit trade-offs; measurements over unbenchmarked claims of scale |
+| **Research ID** | [ORCID 0009-0003-0045-4950](https://orcid.org/0009-0003-0045-4950) |
 
 ---
 
 ## `02 / selected-work`
 
-### `02.1 // systems & compilers`
+### Systems, Compilers & Distributed Training
 
-#### [TrainPulse](https://github.com/ErSrivastava10/TrainPluse)
-*Research · Distributed training observability*
+#### [TrainPluse](https://github.com/ErSrivastava10/TrainPluse)
+*Distributed training observability & fault localization*
 
-Co-developed a lightweight fault-localization pipeline for multi-node LLM training. Combines iteration-time change detection, component-level anomaly scores, and dependency-aware reasoning to pinpoint fail-slow behavior across training stages and hardware telemetry.
+Lightweight fault-localization pipeline for multi-node LLM training combining iteration-time change detection, component-level anomaly scores, and dependency-aware reasoning to pinpoint fail-slow bottlenecks.
 
 - **100% single-fault localization accuracy**
-- **Under 1% runtime overhead**, compared with **2.18%** for the PyTorch profiler
-- Evaluated on a **4-node cluster** fine-tuning **Llama 3 8B** across **PyTorch DDP**, **DeepSpeed**, and **Horovod**
+- **Under 1% runtime overhead** vs. **2.18%** for the PyTorch profiler
+- Evaluated on a **4-node cluster** fine-tuning **Llama 3 8B** · Under submission to **ACM SIGMETRICS 2027**
 
-**Stack:** `Python` · `PyTorch DDP` · `DeepSpeed` · `Horovod` · `Distributed GPU Systems`
-
-> Under submission to ACM SIGMETRICS 2027.
+**Stack:** `Python` · `PyTorch DDP` · `Distributed GPU training`
 
 #### [LAOP Compiler](https://github.com/Vishal45718/LAOP-compiler)
-*Compiler backend*
+*Domain-specific compiler backend*
 
-A domain-specific compiler for linear-algebra expressions featuring AST parsing, compile-time type and matrix-dimension validation, matrix-chain multiplication optimization, and Eigen-backed C++ code generation.
+Compiles high-level linear-algebra expressions into Eigen-backed C++ code with semantic checks and matrix-chain ordering optimization.
 
-**Stack:** `C++17` · `Eigen`
+**Stack:** `C++` · `Eigen`
 
-#### [Code Plagiarism Detection System](https://github.com/Vishal45718/Plagarism_detection)
-*Systems & algorithmic fingerprinting*
+#### [TCP Server-Client Analysis](https://github.com/Vishal45718/TCP-server-client-analysis)
+*Network systems & load benchmarking*
 
-A source-code similarity engine combining MinHash and Winnowing document fingerprinting with multi-metric structural analysis.
+C++ socket server and client using JSON payloads, packet analysis, and throughput benchmarking across multi-client loads.
 
-**Stack:** `C++17` · `JavaScript`
+**Stack:** `C++` · `Sockets` · `JSON`
 
 ---
 
-### `02.2 // backend & full-stack`
+### Applied AI, Agents & ML
+
+#### [ForestWatch_AI](https://github.com/Vishal45718/ForestWatch_AI)
+*Geospatial satellite change detection*
+
+Detects deforestation and land-cover shifts from multi-temporal Sentinel-2 imagery using ResNet-50/EuroSAT training and Global Forest Watch validation.
+
+**Stack:** `Python` · `PyTorch` · `Sentinel-2` · `EuroSAT` · `Global Forest Watch`
+
+#### [Multi-Agent Orchestrator System](https://github.com/Vishal45718/MultiAgentOrchestratorSystem)
+*Agentic workflows & human-in-the-loop*
+
+Production-oriented multi-agent orchestration system with LangGraph, FastAPI, Celery, PostgreSQL, ChromaDB, and human-in-the-loop checkpoints.
+
+**Stack:** `Python` · `LangGraph` · `FastAPI` · `Celery` · `PostgreSQL` · `ChromaDB`
+
+#### [Self-Healing RAG](https://github.com/Vishal45718/Self_Healing_RAG)
+*Self-correcting retrieval & evaluation*
+
+RAG pipeline using retrieval, generation, and a critic agent to catch hallucinations and retry or abstain when evidence is weak.
+
+**Stack:** `Python` · `LangGraph` · `Vector DB` · `Sentence Transformers`
+
+#### [Phoenix Multi-Agent Wildfire Rescue](https://github.com/Vishal45718/phoenix-multi-agent-wildfire-rescue)
+*Autonomous swarm & RL coordination*
+
+Multi-agent wildfire search and rescue simulation coordinating UAV swarms and ground vehicles with reinforcement learning and safety constraints.
+
+**Stack:** `Python` · `Reinforcement Learning` · `Multi-Agent Systems`
+
+#### [Grounded Multimodal AI Tutor](https://github.com/Vishal45718/grounded-multimodal-ai-tutor-dat)
+*Timestamped lecture retrieval & learning memory*
+
+Turns lecture videos into timestamped, version-aware audio and visual evidence with hybrid retrieval, grounded answers, and learner memory.
+
+**Stack:** `Multimodal AI` · `Hybrid Retrieval` · `Web`
+
+---
+
+### Full-Stack, Data & Infrastructure
 
 #### [seatlock](https://github.com/Vishal45718/seatlock)
-*Transactional backend & concurrency*
+*Concurrency-safe booking service*
 
-A concurrency-safe seat-locking REST service engineered around row-level locks (`SELECT ... FOR UPDATE`), partial unique indexes, lazy TTL expiration, Alembic schema migrations, and idempotent retry handling.
+FastAPI seat-locking backend with time-bound locks, secure reservations, and concurrency handling backed by PostgreSQL.
 
-**Stack:** `Python` · `FastAPI` · `SQLAlchemy 2.0` · `psycopg v3` · `PostgreSQL 16`
+**Stack:** `Python` · `FastAPI` · `PostgreSQL`
 
-#### [Sonara](https://github.com/Vishal45718/Sonara)
-*Media streaming backend*
+#### [Vinara / Sonara](https://github.com/Vishal45718/Vinara)
+*Music streaming & creator analytics*
 
-A music-streaming backend featuring trending song rollups, artist and album discovery APIs, object storage integration, caching, and static type/lint verification.
+Music streaming platform supporting artist uploads, adaptive audio streaming, playlists, discovery, and artist analytics.
 
-**Stack:** `Python` · `FastAPI` · `SQLAlchemy 2.0` · `PostgreSQL` · `Redis` · `MinIO`
-
-#### [Analytics-BI](https://github.com/Vishal45718/Analytics-BI)
-*Data ingestion & business intelligence platform*
-
-A streaming data-ingestion and dashboard platform with GridFS storage, automatic schema inference, Dead Letter Queue quarantine, background worker queues, real-time progress events, and RBAC.
-
-**Stack:** `Node.js` · `Express` · `MongoDB GridFS` · `Redis` · `BullMQ` · `Socket.IO`
+**Stack:** `Python` · `Streaming & Media`
 
 #### [Inventory Management System](https://github.com/Vishal45718/IMS_Full-Stack-Inventory-Management-System)
-*Full-stack web application*
+*Multi-branch full-stack operations*
 
-A multi-branch inventory platform with REST APIs, JWT authentication, role-based access control, and relational database constraints, triggers, and stored functions for stock and order tracking.
+Multi-branch inventory platform with REST APIs, JWT authentication, role-based access, and real-time stock tracking.
 
 **Stack:** `Go` · `Gin` · `MySQL` · `Next.js`
 
+#### [Scalable Recommendation System](https://github.com/Vishal45718/Scalable_Recommendation_System)
+*Event-driven recommendation pipeline*
+
+Real-time recommendation architecture combining Kafka ingestion, FAISS vector search, Redis caching, and PostgreSQL.
+
+**Stack:** `FastAPI` · `Kafka` · `FAISS` · `Redis` · `PostgreSQL`
+
+#### [Codebase Cartographer](https://github.com/Vishal45718/Codebase_Cartographer)
+*Repository structure & complexity mapper*
+
+Turns GitHub repositories into interactive visual maps of project structure, dependencies, and complexity.
+
+**Stack:** `TypeScript` · `Repo Analysis`
+
 ---
 
-### `02.3 // applied AI & research`
+### More Builds & Experiments
 
-#### [ForestWatch_AI](https://github.com/Vishal45718/ForestWatch_AI)
-*Geospatial change detection & validation*
-
-An automated forest change-detection and validation pipeline combining EuroSAT-tuned classification, two-date Sentinel-2 imagery from Microsoft Planetary Computer, and reference alignment against Global Forest Watch tree-cover-loss tiles.
-
-**Stack:** `Python` · `PyTorch` · `Rasterio` · `Sentinel-2` · `Global Forest Watch`
-
-#### [Self-Healing RAG](https://github.com/Vishal45718/Self_Healing_RAG)
-*Agentic retrieval & evaluation*
-
-A self-correcting retrieval pipeline with cyclic graph routing, query reformulation, grounded retry, abstention on weak evidence, and an automated evaluation harness verified with `pytest`.
-
-**Stack:** `Python` · `LangGraph` · `ChromaDB` · `Sentence Transformers`
-
-#### Multi-Agent Orchestration System
-*Stateful agent runtime*
-
-A cyclic multi-agent workflow engine (`Router`, `Researcher`, `Critic`) featuring a provider-neutral JSON Schema tool registry across OpenAI and Anthropic adapters, human-in-the-loop checkpoints, and PostgreSQL state persistence.
-
-**Stack:** `Python` · `LangGraph` · `SQLAlchemy 2.0` · `PostgreSQL` · `Alembic`
-
-#### [Local RAG Chatbot](https://github.com/Vishal45718/AI_powered_chatbot)
-*Privacy-first document Q&A*
-
-An offline-capable retrieval assistant that ingests PDF, TXT, CSV, and Markdown files into ChromaDB and answers queries using reranking and local Ollama inference.
-
-**Stack:** `Python` · `ChromaDB` · `Ollama`
+- **AI & ML:** [Image Captioning Model](https://github.com/Vishal45718/Image_Captioning_Model-) (`TensorFlow/Keras` CNN + LSTM on Flickr8k), [AI-Powered Chatbot](https://github.com/Vishal45718/AI_powered_chatbot) (Agentic RAG), [Algo Check](https://github.com/Vishal45718/Algo_check) (AI CS concept & complexity analyzer), [Regret Radar](https://github.com/Vishal45718/Regret_radar) (AI decision-path simulator)
+- **Systems & Tools:** [Plagiarism Detection](https://github.com/Vishal45718/Plagarism_detection) (`C++17` + web UI fingerprinting), [Mini Browser](https://github.com/Vishal45718/Mini_Browser) (Python HTTP fetch, HTML tokenizer, terminal renderer), [PaperView](https://github.com/Vishal45718/PDF_Viewer_) (`Python`, `PySide6`, `PyMuPDF` desktop PDF tool), [Collaborative Editor](https://github.com/Vishal45718/collaborative-editor) (real-time collaborative IDE)
+- **Algorithms & Practice:** [DSA](https://github.com/Vishal45718/DSA), [CSES](https://github.com/Vishal45718/CSES), and [NeetCode Submissions](https://github.com/Vishal45718/neetcode-submissions) (`C++`)
 
 ---
 
@@ -148,13 +169,13 @@ An offline-capable retrieval assistant that ingests PDF, TXT, CSV, and Markdown 
 ![TypeScript](https://img.shields.io/badge/TypeScript-172033?style=flat-square&logo=typescript&logoColor=67E8A5)
 ![SQL](https://img.shields.io/badge/SQL-172033?style=flat-square&logo=mysql&logoColor=67E8A5)
 
-**Systems & infrastructure**<br/>
+**Systems and infrastructure**<br/>
 ![Linux](https://img.shields.io/badge/Linux-172033?style=flat-square&logo=linux&logoColor=67E8A5)
 ![Docker](https://img.shields.io/badge/Docker-172033?style=flat-square&logo=docker&logoColor=67E8A5)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-172033?style=flat-square&logo=postgresql&logoColor=67E8A5)
 ![Redis](https://img.shields.io/badge/Redis-172033?style=flat-square&logo=redis&logoColor=67E8A5)
 
-**Machine learning & AI**<br/>
+**Machine learning and AI**<br/>
 ![PyTorch](https://img.shields.io/badge/PyTorch-172033?style=flat-square&logo=pytorch&logoColor=67E8A5)
 
 </div>
@@ -163,7 +184,7 @@ An offline-capable retrieval assistant that ingests PDF, TXT, CSV, and Markdown 
 
 ## `04 / elsewhere`
 
-**Problem solving:** 500+ DSA problems solved across LeetCode and Codeforces
+**Problem solving:** 500+ DSA problems solved across LeetCode, CSES, and NeetCode
 
 <div align="center">
 
