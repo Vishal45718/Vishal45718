@@ -31,7 +31,7 @@
 
 ## `01 / whoami`
 
-I like working close to the metal and tracing problems across the stack, from compiler passes and concurrency primitives to distributed GPU training and production backends.
+I like working close to the metal and tracing problems across the stack, from compiler passes and database locking to distributed GPU training and agentic AI systems.
 
 | | |
 |:--|:--|
@@ -42,7 +42,9 @@ I like working close to the metal and tracing problems across the stack, from co
 
 ## `02 / selected-work`
 
-### TrainPulse
+### `02.1 // systems & compilers`
+
+#### [TrainPulse](https://github.com/ErSrivastava10/TrainPluse)
 *Research · Distributed training observability*
 
 Co-developed a lightweight fault-localization pipeline for multi-node LLM training. Combines iteration-time change detection, component-level anomaly scores, and dependency-aware reasoning to pinpoint fail-slow behavior across training stages and hardware telemetry.
@@ -51,44 +53,87 @@ Co-developed a lightweight fault-localization pipeline for multi-node LLM traini
 - **Under 1% runtime overhead**, compared with **2.18%** for the PyTorch profiler
 - Evaluated on a **4-node cluster** fine-tuning **Llama 3 8B** across **PyTorch DDP**, **DeepSpeed**, and **Horovod**
 
-**Stack:** `Python` · `PyTorch DDP` · `DeepSpeed` · `Distributed GPU systems`
+**Stack:** `Python` · `PyTorch DDP` · `DeepSpeed` · `Horovod` · `Distributed GPU Systems`
 
-> Under submission to ACM SIGMETRICS 2027. The research code is not public yet; contact me for details.
+> Under submission to ACM SIGMETRICS 2027.
 
-### [seatlock](https://github.com/Vishal45718/seatlock)
-*Transactional backend & concurrency*
-
-A concurrency-safe seat-locking REST service engineered around row-level locks (`SELECT ... FOR UPDATE`), partial unique indexes, lazy TTL expiration, Alembic schema migrations, and idempotent retry handling.
-
-**Stack:** `Python` · `FastAPI` · `SQLAlchemy 2.0` · `psycopg v3` · `PostgreSQL 16`
-
-### [LAOP Compiler](https://github.com/Vishal45718/LAOP-compiler)
+#### [LAOP Compiler](https://github.com/Vishal45718/LAOP-compiler)
 *Compiler backend*
 
 A domain-specific compiler for linear-algebra expressions featuring AST parsing, compile-time type and matrix-dimension validation, matrix-chain multiplication optimization, and Eigen-backed C++ code generation.
 
 **Stack:** `C++17` · `Eigen`
 
-### [ForestWatch_AI](https://github.com/Vishal45718/ForestWatch_AI)
+#### [Code Plagiarism Detection System](https://github.com/Vishal45718/Plagarism_detection)
+*Systems & algorithmic fingerprinting*
+
+A source-code similarity engine combining MinHash and Winnowing document fingerprinting with multi-metric structural analysis.
+
+**Stack:** `C++17` · `JavaScript`
+
+---
+
+### `02.2 // backend & full-stack`
+
+#### [seatlock](https://github.com/Vishal45718/seatlock)
+*Transactional backend & concurrency*
+
+A concurrency-safe seat-locking REST service engineered around row-level locks (`SELECT ... FOR UPDATE`), partial unique indexes, lazy TTL expiration, Alembic schema migrations, and idempotent retry handling.
+
+**Stack:** `Python` · `FastAPI` · `SQLAlchemy 2.0` · `psycopg v3` · `PostgreSQL 16`
+
+#### [Sonara](https://github.com/Vishal45718/Sonara)
+*Media streaming backend*
+
+A music-streaming backend featuring trending song rollups, artist and album discovery APIs, object storage integration, caching, and static type/lint verification.
+
+**Stack:** `Python` · `FastAPI` · `SQLAlchemy 2.0` · `PostgreSQL` · `Redis` · `MinIO`
+
+#### [Analytics-BI](https://github.com/Vishal45718/Analytics-BI)
+*Data ingestion & business intelligence platform*
+
+A streaming data-ingestion and dashboard platform with GridFS storage, automatic schema inference, Dead Letter Queue quarantine, background worker queues, real-time progress events, and RBAC.
+
+**Stack:** `Node.js` · `Express` · `MongoDB GridFS` · `Redis` · `BullMQ` · `Socket.IO`
+
+#### [Inventory Management System](https://github.com/Vishal45718/IMS_Full-Stack-Inventory-Management-System)
+*Full-stack web application*
+
+A multi-branch inventory platform with REST APIs, JWT authentication, role-based access control, and relational database constraints, triggers, and stored functions for stock and order tracking.
+
+**Stack:** `Go` · `Gin` · `MySQL` · `Next.js`
+
+---
+
+### `02.3 // applied AI & research`
+
+#### [ForestWatch_AI](https://github.com/Vishal45718/ForestWatch_AI)
 *Geospatial change detection & validation*
 
-An automated forest change-detection and benchmark validation pipeline combining EuroSAT-tuned classification, multi-temporal Sentinel-2 imagery from Microsoft Planetary Computer, and reference alignment against Global Forest Watch tree-cover-loss tiles.
+An automated forest change-detection and validation pipeline combining EuroSAT-tuned classification, two-date Sentinel-2 imagery from Microsoft Planetary Computer, and reference alignment against Global Forest Watch tree-cover-loss tiles.
 
 **Stack:** `Python` · `PyTorch` · `Rasterio` · `Sentinel-2` · `Global Forest Watch`
 
-### [Self-Healing RAG](https://github.com/Vishal45718/Self_Healing_RAG)
+#### [Self-Healing RAG](https://github.com/Vishal45718/Self_Healing_RAG)
 *Agentic retrieval & evaluation*
 
 A self-correcting retrieval pipeline with cyclic graph routing, query reformulation, grounded retry, abstention on weak evidence, and an automated evaluation harness verified with `pytest`.
 
 **Stack:** `Python` · `LangGraph` · `ChromaDB` · `Sentence Transformers`
 
-### [Inventory Management System](https://github.com/Vishal45718/IMS_Full-Stack-Inventory-Management-System)
-*Full-stack web application*
+#### Multi-Agent Orchestration System
+*Stateful agent runtime*
 
-A multi-branch inventory platform built with REST APIs, JWT authentication, role-based access control, and relational database constraints, triggers, and stored functions for stock and order tracking.
+A cyclic multi-agent workflow engine (`Router`, `Researcher`, `Critic`) featuring a provider-neutral JSON Schema tool registry across OpenAI and Anthropic adapters, human-in-the-loop checkpoints, and PostgreSQL state persistence.
 
-**Stack:** `Go` · `Gin` · `MySQL` · `Next.js`
+**Stack:** `Python` · `LangGraph` · `SQLAlchemy 2.0` · `PostgreSQL` · `Alembic`
+
+#### [Local RAG Chatbot](https://github.com/Vishal45718/AI_powered_chatbot)
+*Privacy-first document Q&A*
+
+An offline-capable retrieval assistant that ingests PDF, TXT, CSV, and Markdown files into ChromaDB and answers queries using reranking and local Ollama inference.
+
+**Stack:** `Python` · `ChromaDB` · `Ollama`
 
 ---
 
@@ -103,13 +148,13 @@ A multi-branch inventory platform built with REST APIs, JWT authentication, role
 ![TypeScript](https://img.shields.io/badge/TypeScript-172033?style=flat-square&logo=typescript&logoColor=67E8A5)
 ![SQL](https://img.shields.io/badge/SQL-172033?style=flat-square&logo=mysql&logoColor=67E8A5)
 
-**Systems and infrastructure**<br/>
+**Systems & infrastructure**<br/>
 ![Linux](https://img.shields.io/badge/Linux-172033?style=flat-square&logo=linux&logoColor=67E8A5)
 ![Docker](https://img.shields.io/badge/Docker-172033?style=flat-square&logo=docker&logoColor=67E8A5)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-172033?style=flat-square&logo=postgresql&logoColor=67E8A5)
 ![Redis](https://img.shields.io/badge/Redis-172033?style=flat-square&logo=redis&logoColor=67E8A5)
 
-**Machine learning and AI**<br/>
+**Machine learning & AI**<br/>
 ![PyTorch](https://img.shields.io/badge/PyTorch-172033?style=flat-square&logo=pytorch&logoColor=67E8A5)
 
 </div>
@@ -118,7 +163,7 @@ A multi-branch inventory platform built with REST APIs, JWT authentication, role
 
 ## `04 / elsewhere`
 
-**Problem solving:** 500+ DSA problems solved across competitive coding platforms
+**Problem solving:** 500+ DSA problems solved across LeetCode and Codeforces
 
 <div align="center">
 
