@@ -41,112 +41,48 @@ I like working close to the metal and tracing problems across the stack—from c
 
 ---
 
+
 ## `02 / selected-work`
 
-### Systems, Compilers & Distributed Training
+### Flagship Builds
 
-#### [TrainPluse](https://github.com/ErSrivastava10/TrainPluse)
-*Distributed training observability & fault localization*
+| Project | What it does | Highlights / Signal | Stack |
+|:--|:--|:--|:--|
+| **[TrainPluse](https://github.com/ErSrivastava10/TrainPluse)** | Fail-slow fault localization for multi-node LLM training | 100% single-fault accuracy · <1% overhead (vs. 2.18% PyTorch profiler) · ACM SIGMETRICS '27 submission | `Python` `PyTorch DDP` |
+| **[LAOP Compiler](https://github.com/Vishal45718/LAOP-compiler)** | DSL compiler backend for linear algebra | Generates Eigen-backed C++ with semantic checks & matrix-chain optimization | `C++` `Eigen` |
+| **[Multi-Agent Orchestrator](https://github.com/Vishal45718/MultiAgentOrchestratorSystem)** | Production agentic workflows with checkpoints | Human-in-the-loop graph state, async task queue, vector persistence | `LangGraph` `FastAPI` `Celery` `PostgreSQL` |
+| **[seatlock](https://github.com/Vishal45718/seatlock)** | Concurrency-safe booking service | Time-bound locks, race-condition handling, ACID reservations | `FastAPI` `PostgreSQL` |
 
-Lightweight fault-localization pipeline for multi-node LLM training combining iteration-time change detection, component-level anomaly scores, and dependency-aware reasoning to pinpoint fail-slow bottlenecks.
+<details>
+<summary><b>More Systems, Applied AI & Full-Stack Projects (Click to expand)</b></summary>
+<br/>
 
-- **100% single-fault localization accuracy**
-- **Under 1% runtime overhead** vs. **2.18%** for the PyTorch profiler
-- Evaluated on a **4-node cluster** fine-tuning **Llama 3 8B** · Under submission to **ACM SIGMETRICS 2027**
+#### Systems & Networking
+- **[TCP Server-Client Analysis](https://github.com/Vishal45718/TCP-server-client-analysis)** — C++ socket server/client with JSON payloads, packet analysis, and multi-client throughput benchmarking.
+- **[Plagiarism Detection](https://github.com/Vishal45718/Plagarism_detection)** — `C++17` + web UI fingerprinting.
+- **[Mini Browser](https://github.com/Vishal45718/Mini_Browser)** — Python HTTP fetch, HTML tokenizer, and terminal renderer.
+- **[PaperView](https://github.com/Vishal45718/PDF_Viewer_)** — Desktop PDF tool (`Python`, `PySide6`, `PyMuPDF`).
 
-**Stack:** `Python` · `PyTorch DDP` · `Distributed GPU training`
+#### Applied AI, Agents & ML
+- **[ForestWatch_AI](https://github.com/Vishal45718/ForestWatch_AI)** — Sentinel-2 deforestation & change detection (`ResNet-50`, `EuroSAT`, Global Forest Watch).
+- **[Self-Healing RAG](https://github.com/Vishal45718/Self_Healing_RAG)** — Retrieval + generation + critic agent to catch hallucinations, retry, or abstain.
+- **[Phoenix Wildfire Rescue](https://github.com/Vishal45718/phoenix-multi-agent-wildfire-rescue)** — RL swarm coordination for UAVs and ground vehicles with safety constraints.
+- **[Grounded Multimodal AI Tutor](https://github.com/Vishal45718/grounded-multimodal-ai-tutor-dat)** — Timestamped lecture video retrieval with hybrid search and learner memory.
+- **[Image Captioning Model](https://github.com/Vishal45718/Image_Captioning_Model-)** — `TensorFlow/Keras` CNN + LSTM on Flickr8k.
+- **[AI-Powered Chatbot](https://github.com/Vishal45718/AI_powered_chatbot)** — Agentic RAG.
+- **[Algo Check](https://github.com/Vishal45718/Algo_check)** & **[Regret Radar](https://github.com/Vishal45718/Regret_radar)** — AI CS complexity analyzer & decision-path simulator.
 
-#### [LAOP Compiler](https://github.com/Vishal45718/LAOP-compiler)
-*Domain-specific compiler backend*
+#### Full-Stack & Data Infrastructure
+- **[Vinara / Sonara](https://github.com/Vishal45718/Vinara)** — Music streaming platform with adaptive audio and creator analytics.
+- **[Inventory Management System](https://github.com/Vishal45718/IMS_Full-Stack-Inventory-Management-System)** — Multi-branch REST APIs, JWT/RBAC, stock tracking (`Go`, `Gin`, `MySQL`, `Next.js`).
+- **[Scalable Recommendation System](https://github.com/Vishal45718/Scalable_Recommendation_System)** — Real-time pipeline (`Kafka`, `FAISS`, `Redis`, `PostgreSQL`, `FastAPI`).
+- **[Codebase Cartographer](https://github.com/Vishal45718/Codebase_Cartographer)** — Interactive repo structure, dependency, and complexity mapper (`TypeScript`).
+- **[Collaborative Editor](https://github.com/Vishal45718/collaborative-editor)** — Real-time collaborative IDE.
 
-Compiles high-level linear-algebra expressions into Eigen-backed C++ code with semantic checks and matrix-chain ordering optimization.
+#### Algorithms & Practice
+- **[DSA](https://github.com/Vishal45718/DSA)** · **[CSES](https://github.com/Vishal45718/CSES)** · **[NeetCode Submissions](https://github.com/Vishal45718/neetcode-submissions)** (`C++`)
 
-**Stack:** `C++` · `Eigen`
-
-#### [TCP Server-Client Analysis](https://github.com/Vishal45718/TCP-server-client-analysis)
-*Network systems & load benchmarking*
-
-C++ socket server and client using JSON payloads, packet analysis, and throughput benchmarking across multi-client loads.
-
-**Stack:** `C++` · `Sockets` · `JSON`
-
----
-
-### Applied AI, Agents & ML
-
-#### [ForestWatch_AI](https://github.com/Vishal45718/ForestWatch_AI)
-*Geospatial satellite change detection*
-
-Detects deforestation and land-cover shifts from multi-temporal Sentinel-2 imagery using ResNet-50/EuroSAT training and Global Forest Watch validation.
-
-**Stack:** `Python` · `PyTorch` · `Sentinel-2` · `EuroSAT` · `Global Forest Watch`
-
-#### [Multi-Agent Orchestrator System](https://github.com/Vishal45718/MultiAgentOrchestratorSystem)
-*Agentic workflows & human-in-the-loop*
-
-Production-oriented multi-agent orchestration system with LangGraph, FastAPI, Celery, PostgreSQL, ChromaDB, and human-in-the-loop checkpoints.
-
-**Stack:** `Python` · `LangGraph` · `FastAPI` · `Celery` · `PostgreSQL` · `ChromaDB`
-
-#### [Self-Healing RAG](https://github.com/Vishal45718/Self_Healing_RAG)
-*Self-correcting retrieval & evaluation*
-
-RAG pipeline using retrieval, generation, and a critic agent to catch hallucinations and retry or abstain when evidence is weak.
-
-**Stack:** `Python` · `LangGraph` · `Vector DB` · `Sentence Transformers`
-
-#### [Phoenix Multi-Agent Wildfire Rescue](https://github.com/Vishal45718/phoenix-multi-agent-wildfire-rescue)
-*Autonomous swarm & RL coordination*
-
-Multi-agent wildfire search and rescue simulation coordinating UAV swarms and ground vehicles with reinforcement learning and safety constraints.
-
-**Stack:** `Python` · `Reinforcement Learning` · `Multi-Agent Systems`
-
-#### [Grounded Multimodal AI Tutor](https://github.com/Vishal45718/grounded-multimodal-ai-tutor-dat)
-*Timestamped lecture retrieval & learning memory*
-
-Turns lecture videos into timestamped, version-aware audio and visual evidence with hybrid retrieval, grounded answers, and learner memory.
-
-**Stack:** `Multimodal AI` · `Hybrid Retrieval` · `Web`
-
----
-
-### Full-Stack, Data & Infrastructure
-
-#### [seatlock](https://github.com/Vishal45718/seatlock)
-*Concurrency-safe booking service*
-
-FastAPI seat-locking backend with time-bound locks, secure reservations, and concurrency handling backed by PostgreSQL.
-
-**Stack:** `Python` · `FastAPI` · `PostgreSQL`
-
-#### [Vinara / Sonara](https://github.com/Vishal45718/Vinara)
-*Music streaming & creator analytics*
-
-Music streaming platform supporting artist uploads, adaptive audio streaming, playlists, discovery, and artist analytics.
-
-**Stack:** `Python` · `Streaming & Media`
-
-#### [Inventory Management System](https://github.com/Vishal45718/IMS_Full-Stack-Inventory-Management-System)
-*Multi-branch full-stack operations*
-
-Multi-branch inventory platform with REST APIs, JWT authentication, role-based access, and real-time stock tracking.
-
-**Stack:** `Go` · `Gin` · `MySQL` · `Next.js`
-
-#### [Scalable Recommendation System](https://github.com/Vishal45718/Scalable_Recommendation_System)
-*Event-driven recommendation pipeline*
-
-Real-time recommendation architecture combining Kafka ingestion, FAISS vector search, Redis caching, and PostgreSQL.
-
-**Stack:** `FastAPI` · `Kafka` · `FAISS` · `Redis` · `PostgreSQL`
-
-#### [Codebase Cartographer](https://github.com/Vishal45718/Codebase_Cartographer)
-*Repository structure & complexity mapper*
-
-Turns GitHub repositories into interactive visual maps of project structure, dependencies, and complexity.
-
-**Stack:** `TypeScript` · `Repo Analysis`
+</details>
 
 ---
 
