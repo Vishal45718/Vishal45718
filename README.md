@@ -47,12 +47,14 @@ CSE undergrad at IIT Hyderabad building compilers, backend services, and applied
 
 ---
 
+
 ## `03 / certificates`
 
 | Certificate | Issuer | File | Status |
 |:--|:--|:--|:--|
+| Career Essentials in Generative AI | Microsoft & LinkedIn | [CertificateOfCompletion_Career Essentials in Generative AI by Microsoft and LinkedIn.pdf](./certificates/CertificateOfCompletion_Career%20Essentials%20in%20Generative%20AI%20by%20Microsoft%20and%20LinkedIn.pdf) | Uploaded |
 | Critical Thinking in the AI Era | HP LIFE | [HP_Critical_Thinking_in_the_AI_Era.pdf](./certificates/HP_Critical_Thinking_in_the_AI_Era.pdf) | Uploaded |
-| Additional certificates | — | — | Adding next week |
+
 
 ---
 
