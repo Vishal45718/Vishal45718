@@ -158,7 +158,13 @@ Turns GitHub repositories into interactive visual maps of project structure, dep
 
 ---
 
-## `03 / toolchain`
+## `03 / certificates`
+
+- [Critical Thinking in the AI Era — HP LIFE](./certificates/HP_Critical_Thinking_in_the_AI_Era.pdf)
+
+---
+
+## `04 / toolchain`
 
 <div align="center">
 
@@ -182,12 +188,13 @@ Turns GitHub repositories into interactive visual maps of project structure, dep
 
 ---
 
-## `04 / elsewhere`
-
-**Problem solving:** 500+ DSA problems solved across LeetCode, CSES, and NeetCode
+## `05 / elsewhere`
 
 <div align="center">
 
+<a href="https://leetcode.com/u/3AsYkdWOgC/">
+  <img src="https://img.shields.io/badge/LeetCode-profile-172033?style=flat-square&logo=leetcode&logoColor=67E8A5" alt="LeetCode Profile"/>
+</a>
 <a href="https://linkedin.com/in/Vishal-V-ab8a2131b/">
   <img src="https://img.shields.io/badge/LinkedIn-connect-172033?style=flat-square&labelColor=172033" alt="Connect on LinkedIn"/>
 </a>
