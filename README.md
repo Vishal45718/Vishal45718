@@ -10,9 +10,9 @@
 
 # Vishal Varukolu
 
-**B.Tech CSE @ IIT Hyderabad · Class of 2027**
+**B.Tech CSE @ IIT Hyderabad · Class of 2027**[cite: p13n-ltm]
 
-`systems` · `backend` · `compilers` · `applied ML`
+`systems` · `compilers` · `backend` · `applied ML`
 
 </div>
 
@@ -20,37 +20,43 @@
 
 ## `01 / whoami`
 
-Final-year CSE student at IIT Hyderabad. I spend most of my time on backend services, compilers, local tooling, and ML pipelines.
+CSE undergrad at IIT Hyderabad building compilers, backend services, and applied ML tools. Mostly work in C++, Python, Go, and TypeScript.
 
 ---
 
 ## `02 / selected-work`
 
-| Category | Project | What it does | Stack |
+| Category | Project | What it is | Stack |
 |:--|:--|:--|:--|
-| **Compilers & Memory** | **[LAOP Compiler](https://github.com/Vishal45718/LAOP-compiler)** | DSL for linear algebra emitting Eigen C++ with matrix-chain ordering | `C++` `Eigen` |
-| **Compilers & Memory** | **[CnCpp](https://github.com/Vishal45718/CnCpp)** | Interactive C++ pointer, reference, and memory-layout visualizer | `TypeScript` `React` |
-| **Backend & Data** | **[IMS](https://github.com/Vishal45718/IMS_Full-Stack-Inventory-Management-System)** | Multi-branch inventory APIs, auth/RBAC, and stock tracking | `Go` `Gin` `MySQL` `Next.js` |
-| **Backend & Data** | **[seatlock](https://github.com/Vishal45718/seatlock)** | Seat reservation API with time-bound locks and DB constraints | `FastAPI` `PostgreSQL` |
-| **Backend & Data** | **[Scalable Recommendation System](https://github.com/Vishal45718/Scalable_Recommendation_System)** | Event-driven pipeline with vector search and caching | `FastAPI` `Kafka` `FAISS` `Redis` |
-| **Applied ML & Agents** | **[Multi-Agent Orchestrator](https://github.com/Vishal45718/MultiAgentOrchestratorSystem)** | Graph workflows with checkpoints, workers, and persistence | `LangGraph` `FastAPI` `Celery` |
-| **Applied ML & Agents** | **[Self-Healing RAG](https://github.com/Vishal45718/Self_Healing_RAG)** | Retrieval pipeline with critic retry/abstention and evals | `Python` `LangGraph` `ChromaDB` |
-| **Applied ML & Agents** | **[ForestWatch_AI](https://github.com/Vishal45718/ForestWatch_AI)** | Multi-temporal satellite change detection on Sentinel-2 | `Python` `PyTorch` |
+| Compilers | [LAOP-compiler](https://github.com/Vishal45718/LAOP-compiler) | Linear-algebra DSL compiler emitting Eigen C++ with matrix-chain ordering | `C++` `Eigen` |
+| AI & RAG | [Self_Healing_RAG](https://github.com/Vishal45718/Self_Healing_RAG) | Retrieval pipeline with critic-based retry and abstention checks | `Python` `LangGraph` `ChromaDB` |
+| Backend & Data | [seatlock](https://github.com/Vishal45718/seatlock) | Reservation service focused on concurrency and lock handling | `FastAPI` `PostgreSQL` |
+| Backend & Data | [IMS_Full-Stack-Inventory-Management-System](https://github.com/Vishal45718/IMS_Full-Stack-Inventory-Management-System) | Multi-branch inventory app with auth and stock tracking | `Go` `Gin` `MySQL` `Next.js` |
+| Backend & Data | [Scalable_Recommendation_System](https://github.com/Vishal45718/Scalable_Recommendation_System) | Event-driven recommendation pipeline prototype | `FastAPI` `Kafka` `FAISS` `Redis` |
+| Systems & Tools | [TCP-server-client-analysis](https://github.com/Vishal45718/TCP-server-client-analysis) | C++ socket client/server with multi-client throughput tests | `C++` `Sockets` |
+| Systems & Tools | [Codebase_Cartographer](https://github.com/Vishal45718/Codebase_Cartographer) | Repository structure and dependency visualizer | `TypeScript` |
 
 <details>
-<summary><b>More repos & notes</b></summary>
+<summary>More repositories</summary>
 <br/>
 
-- **Systems & Networking:** [TCP Server-Client Analysis](https://github.com/Vishal45718/TCP-server-client-analysis), [Plagiarism Detection](https://github.com/Vishal45718/Plagarism_detection), [Mini Browser](https://github.com/Vishal45718/Mini_Browser), [PaperView](https://github.com/Vishal45718/PDF_Viewer_)
-- **More AI & Apps:** [Grounded Multimodal AI Tutor](https://github.com/Vishal45718/grounded-multimodal-ai-tutor-dat), [Image Captioning](https://github.com/Vishal45718/Image_Captioning_Model-), [AI-Powered Chatbot](https://github.com/Vishal45718/AI_powered_chatbot), [Vinara / Sonara](https://github.com/Vishal45718/Vinara), [Codebase Cartographer](https://github.com/Vishal45718/Codebase_Cartographer), [Collaborative Editor](https://github.com/Vishal45718/collaborative-editor)
-- **Practice:** [DSA](https://github.com/Vishal45718/DSA) · [CSES](https://github.com/Vishal45718/CSES) · [NeetCode Submissions](https://github.com/Vishal45718/neetcode-submissions)
-- **Certs (in progress):** [HP LIFE — Critical Thinking in the AI Era](./certificates/HP_Critical_Thinking_in_the_AI_Era.pdf)
+- **ML & Agents:** [MultiAgentOrchestratorSystem](https://github.com/Vishal45718/MultiAgentOrchestratorSystem), [ForestWatch_AI](https://github.com/Vishal45718/ForestWatch_AI), [grounded-multimodal-ai-tutor-dat](https://github.com/Vishal45718/grounded-multimodal-ai-tutor-dat), [Image_Captioning_Model-](https://github.com/Vishal45718/Image_Captioning_Model-), [AI_powered_chatbot](https://github.com/Vishal45718/AI_powered_chatbot)
+- **Tools & Practice:** [Mini_Browser](https://github.com/Vishal45718/Mini_Browser), [PDF_Viewer_](https://github.com/Vishal45718/PDF_Viewer_), [collaborative-editor](https://github.com/Vishal45718/collaborative-editor), [DSA](https://github.com/Vishal45718/DSA), [CSES](https://github.com/Vishal45718/CSES), [neetcode-submissions](https://github.com/Vishal45718/neetcode-submissions)
 
 </details>
 
 ---
 
-## `03 / toolchain`
+## `03 / certificates`
+
+| Certificate | Issuer | File | Status |
+|:--|:--|:--|:--|
+| Critical Thinking in the AI Era | HP LIFE | [HP_Critical_Thinking_in_the_AI_Era.pdf](./certificates/HP_Critical_Thinking_in_the_AI_Era.pdf) | Uploaded |
+| Additional certificates | — | — | Adding next week |
+
+---
+
+## `04 / toolchain`
 
 <div align="center">
 
@@ -69,7 +75,7 @@ Final-year CSE student at IIT Hyderabad. I spend most of my time on backend serv
 
 ---
 
-## `04 / elsewhere`
+## `05 / elsewhere`
 
 <div align="center">
 
