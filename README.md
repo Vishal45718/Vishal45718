@@ -12,7 +12,7 @@
 
 **B.Tech CSE @ IIT Hyderabad · Class of 2027**
 
-`distributed AI systems` · `compilers` · `backend & concurrency` · `applied ML`
+`systems` · `backend` · `compilers` · `applied ML`
 
 </div>
 
@@ -20,33 +20,31 @@
 
 ## `01 / whoami`
 
-Systems-minded CSE undergrad focusing on compiler backends, transactional storage, and distributed training diagnostics.
-
-| | |
-|:--|:--|
-| **Focus** | Fail-slow fault localization, geospatial change detection, concurrency-safe backends |
-| **Research ID** | [ORCID 0009-0003-0045-4950](https://orcid.org/0009-0003-0045-4950) |
-| **Certificates** | [HP LIFE — Critical Thinking in the AI Era](./certificates/HP_Critical_Thinking_in_the_AI_Era.pdf) |
+Final-year CSE student at IIT Hyderabad. I spend most of my time on backend services, compilers, local tooling, and ML pipelines.
 
 ---
 
 ## `02 / selected-work`
 
-| Project | Summary | Signal / Notes | Stack |
+| Category | Project | What it does | Stack |
 |:--|:--|:--|:--|
-| **[TrainPulse](https://github.com/ErSrivastava10/TrainPluse)** | Fail-slow fault localization for multi-node LLM runs | 100% single-fault accuracy, <1% overhead (vs. 2.18% profiler), ACM SIGMETRICS '27 submission (collaborative) | `Python` `PyTorch DDP` |
-| **[LAOP Compiler](https://github.com/Vishal45718/LAOP-compiler)** | Linear-algebra DSL compiler | Semantic checks & matrix-chain ordering to Eigen C++ | `C++` `Eigen` |
-| **[Multi-Agent Orchestrator](https://github.com/Vishal45718/MultiAgentOrchestratorSystem)** | Stateful agentic workflow engine | Checkpoints, async workers, vector + relational store | `LangGraph` `FastAPI` `Celery` `PostgreSQL` |
-| **[seatlock](https://github.com/Vishal45718/seatlock)** | Concurrency-safe reservation API | Time-bound locks & ACID booking semantics | `FastAPI` `PostgreSQL` |
+| **Compilers & Memory** | **[LAOP Compiler](https://github.com/Vishal45718/LAOP-compiler)** | DSL for linear algebra emitting Eigen C++ with matrix-chain ordering | `C++` `Eigen` |
+| **Compilers & Memory** | **[CnCpp](https://github.com/Vishal45718/CnCpp)** | Interactive C++ pointer, reference, and memory-layout visualizer | `TypeScript` `React` |
+| **Backend & Data** | **[IMS](https://github.com/Vishal45718/IMS_Full-Stack-Inventory-Management-System)** | Multi-branch inventory APIs, auth/RBAC, and stock tracking | `Go` `Gin` `MySQL` `Next.js` |
+| **Backend & Data** | **[seatlock](https://github.com/Vishal45718/seatlock)** | Seat reservation API with time-bound locks and DB constraints | `FastAPI` `PostgreSQL` |
+| **Backend & Data** | **[Scalable Recommendation System](https://github.com/Vishal45718/Scalable_Recommendation_System)** | Event-driven pipeline with vector search and caching | `FastAPI` `Kafka` `FAISS` `Redis` |
+| **Applied ML & Agents** | **[Multi-Agent Orchestrator](https://github.com/Vishal45718/MultiAgentOrchestratorSystem)** | Graph workflows with checkpoints, workers, and persistence | `LangGraph` `FastAPI` `Celery` |
+| **Applied ML & Agents** | **[Self-Healing RAG](https://github.com/Vishal45718/Self_Healing_RAG)** | Retrieval pipeline with critic retry/abstention and evals | `Python` `LangGraph` `ChromaDB` |
+| **Applied ML & Agents** | **[ForestWatch_AI](https://github.com/Vishal45718/ForestWatch_AI)** | Multi-temporal satellite change detection on Sentinel-2 | `Python` `PyTorch` |
 
 <details>
-<summary><b>Archive: Additional Systems, AI & Full-Stack Repos</b></summary>
+<summary><b>More repos & notes</b></summary>
 <br/>
 
-- **Systems & Networking:** [TCP Server-Client Analysis](https://github.com/Vishal45718/TCP-server-client-analysis), [Plagiarism Detection](https://github.com/Vishal45718/Plagarism_detection) (`C++17`), [Mini Browser](https://github.com/Vishal45718/Mini_Browser), [PaperView](https://github.com/Vishal45718/PDF_Viewer_) (`PySide6` / `PyMuPDF`)
-- **Applied AI & ML:** [ForestWatch_AI](https://github.com/Vishal45718/ForestWatch_AI), [Self-Healing RAG](https://github.com/Vishal45718/Self_Healing_RAG), [Phoenix Wildfire Rescue](https://github.com/Vishal45718/phoenix-multi-agent-wildfire-rescue), [Grounded Multimodal AI Tutor](https://github.com/Vishal45718/grounded-multimodal-ai-tutor-dat), [Image Captioning](https://github.com/Vishal45718/Image_Captioning_Model-), [AI-Powered Chatbot](https://github.com/Vishal45718/AI_powered_chatbot), [Algo Check](https://github.com/Vishal45718/Algo_check), [Regret Radar](https://github.com/Vishal45718/Regret_radar)
-- **Full-Stack & Data:** [Vinara / Sonara](https://github.com/Vishal45718/Vinara), [Inventory Management System](https://github.com/Vishal45718/IMS_Full-Stack-Inventory-Management-System) (`Go`, `MySQL`, `Next.js`), [Scalable Recommendation System](https://github.com/Vishal45718/Scalable_Recommendation_System) (`Kafka`, `FAISS`, `Redis`), [Codebase Cartographer](https://github.com/Vishal45718/Codebase_Cartographer), [Collaborative Editor](https://github.com/Vishal45718/collaborative-editor)
+- **Systems & Networking:** [TCP Server-Client Analysis](https://github.com/Vishal45718/TCP-server-client-analysis), [Plagiarism Detection](https://github.com/Vishal45718/Plagarism_detection), [Mini Browser](https://github.com/Vishal45718/Mini_Browser), [PaperView](https://github.com/Vishal45718/PDF_Viewer_)
+- **More AI & Apps:** [Grounded Multimodal AI Tutor](https://github.com/Vishal45718/grounded-multimodal-ai-tutor-dat), [Image Captioning](https://github.com/Vishal45718/Image_Captioning_Model-), [AI-Powered Chatbot](https://github.com/Vishal45718/AI_powered_chatbot), [Vinara / Sonara](https://github.com/Vishal45718/Vinara), [Codebase Cartographer](https://github.com/Vishal45718/Codebase_Cartographer), [Collaborative Editor](https://github.com/Vishal45718/collaborative-editor)
 - **Practice:** [DSA](https://github.com/Vishal45718/DSA) · [CSES](https://github.com/Vishal45718/CSES) · [NeetCode Submissions](https://github.com/Vishal45718/neetcode-submissions)
+- **Certs (in progress):** [HP LIFE — Critical Thinking in the AI Era](./certificates/HP_Critical_Thinking_in_the_AI_Era.pdf)
 
 </details>
 
