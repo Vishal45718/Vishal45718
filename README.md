@@ -48,14 +48,16 @@ CSE undergrad at IIT Hyderabad building compilers, backend services, and applied
 ---
 
 
-## `03 / certificates`
+## `03 / certifications`
 
-| Certificate | Issuer | File | Status |
-|:--|:--|:--|:--|
-| Career Essentials in Generative AI | Microsoft & LinkedIn | [Certificate PDF](./certificates/CertificateOfCompletion_Career%20Essentials%20in%20Generative%20AI%20by%20Microsoft%20and%20LinkedIn.pdf) | Uploaded |
-| Data Science & Analytics | HP LIFE | [Data Science & Analytics.pdf](./certificates/Data%20Science%20%26%20Analytics.pdf) | Uploaded |
-| Critical Thinking in the AI Era | HP LIFE | [Certificate PDF](./certificates/HP_Critical_Thinking_in_the_AI_Era.pdf) | Uploaded |
+| Certification | Issuer | Key Skills / Focus |
+|:--|:--|:--|
+| [Career Essentials in Generative AI](./certificates/CertificateOfCompletion_Career%20Essentials%20in%20Generative%20AI%20by%20Microsoft%20and%20LinkedIn.pdf) | Microsoft & LinkedIn | Generative AI · Microsoft Copilot · Responsible AI |
+| [SQL for Data Analysis](./certificates/SQL%20for%20Data%20Analysis.pdf) | Simplilearn SkillUp | SQL · Data Querying · Data Analysis |
+| [Data Science & Analytics](./certificates/Data%20Science%20%26%20Analytics.pdf) | HP LIFE | Data Analytics · Data-Driven Decision Making |
+| [Critical Thinking in the AI Era](./certificates/HP_Critical_Thinking_in_the_AI_Era.pdf) | HP LIFE | Critical Thinking · AI Bias Awareness · Information Verification |
 
+<sub>4 Certifications · 3 Learning Providers · Focus: AI, SQL & Data Analytics</sub>
 
 ---
 
